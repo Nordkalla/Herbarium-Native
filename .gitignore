@@ -65,3 +65,6 @@ Backups/
 *.jar
 .DS_Store
 Assets/*.iconset/
+
+# Project license
+!/LICENSE

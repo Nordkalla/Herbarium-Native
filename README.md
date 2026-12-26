@@ -5,6 +5,13 @@
 <h1 align="center">Herbarium</h1>
 
 <p align="center">
+  <a href="LICENSE">
+    <img src="https://img.shields.io/badge/License-PolyForm%20Noncommercial-819477" alt="PolyForm Noncommercial License">
+  </a>
+</p>
+
+
+<p align="center">
   <i>A field guide to your texture collections.</i>
 </p>
 
@@ -99,3 +106,15 @@ Herbarium is an independent, AI-assisted software project
 built by akta.
 
 The application is under active development.
+
+
+## License
+
+Herbarium is licensed under the
+[PolyForm Noncommercial License 1.0.0](LICENSE).
+
+Personal and other permitted noncommercial use,
+modification, and redistribution are welcome,
+subject to the license terms.
+
+Commercial use is not granted under this license.
