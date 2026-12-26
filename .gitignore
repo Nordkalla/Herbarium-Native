@@ -1,0 +1,67 @@
+# Swift and Xcode
+.build/
+.swiftpm/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+
+# Application bundles
+dist/
+*.app
+*.dmg
+
+# Local environments
+.venv/
+.venv-*/
+__pycache__/
+*.pyc
+.env
+.env.*
+
+# Personal collections and application data
+*.db
+*.sqlite
+*.sqlite3
+annotations.json
+collections.json
+session.json
+*.herbarium
+*.herbarium.json
+*.herbariumsheet
+*.herbariumsheet.json
+
+# Artwork and generated output
+inputs/
+outputs/
+input/
+output/
+imports/
+exports/
+collections/
+workspace/
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.tiff
+*.bmp
+*.heic
+*.ico
+*.icns
+*.svg
+
+# Approved branding assets
+!Assets/Herbarium.png
+!Assets/Herbarium.svg
+!Assets/Herbarium.icns
+
+# Backups and temporary files
+Backups/
+*.bak
+*.tmp
+*.log
+*.zip
+*.jar
+.DS_Store
+Assets/*.iconset/
